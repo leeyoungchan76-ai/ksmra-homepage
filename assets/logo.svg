@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="한국해양SMR산업발전협회 로고">
+  <circle cx="32" cy="32" r="30" fill="#0B2545"/>
+  <circle cx="32" cy="25" r="9" fill="none" stroke="#13A8A8" stroke-width="3"/>
+  <circle cx="32" cy="25" r="3.2" fill="#C8963E"/>
+  <ellipse cx="32" cy="25" rx="16" ry="5.5" fill="none" stroke="#13A8A8" stroke-width="1.6" transform="rotate(-25 32 25)" opacity=".8"/>
+  <path d="M10 40 q5.5 -4 11 0 t11 0 t11 0 t11 0" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M12 47 q5 -3.5 10 0 t10 0 t10 0 t10 0" fill="none" stroke="#8FE3E3" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M17 53.5 q3.75 -2.6 7.5 0 t7.5 0 t7.5 0 t7.5 0" fill="none" stroke="#13A8A8" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

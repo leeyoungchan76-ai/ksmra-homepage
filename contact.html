@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>문의 | 한국해양SMR산업발전협회</title>
+<link rel="icon" href="assets/logo.svg">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main id="main">
+<div class="page-head"><div class="wrap"><p class="crumb">홈 › 문의</p><h1>문의</h1><p>회원가입·협력·취재 등 무엇이든 문의해 주십시오</p></div></div>
+<section class="block">
+  <div class="wrap grid" style="grid-template-columns:1.5fr 1fr;gap:48px" id="contact-grid">
+    <form class="form" id="contact-form">
+      <div class="two">
+        <div><label for="f-name">이름 *</label><input id="f-name" name="name" required autocomplete="name"></div>
+        <div><label for="f-org">소속 *</label><input id="f-org" name="org" required autocomplete="organization"></div>
+      </div>
+      <div class="two">
+        <div><label for="f-email">회신받을 이메일 *</label><input id="f-email" name="email" type="email" required autocomplete="email"></div>
+        <div><label for="f-type">문의 유형</label>
+          <select id="f-type" name="type"><option>회원가입</option><option>협력 제안</option><option>행사·세미나</option><option>언론·취재</option><option>기타</option></select></div>
+      </div>
+      <div><label for="f-body">문의 내용 *</label><textarea id="f-body" name="body" required></textarea></div>
+      <div class="agree">
+        <b>개인정보 수집·이용 안내</b><br>
+        수집 항목: 이름, 소속, 이메일 / 이용 목적: 문의 회신 / 보유 기간: 회신 완료 후 1년
+        <label><input type="checkbox" required> 위 내용에 동의합니다. (필수)</label>
+      </div>
+      <p class="msg" id="form-msg" role="alert"></p>
+      <div><button class="btn btn-navy" type="submit" style="border:0;cursor:pointer;font:inherit;font-weight:700">문의 보내기</button>
+        <p class="note" style="margin-top:8px">‘문의 보내기’를 누르면 작성 내용이 담긴 메일 창이 열립니다.</p></div>
+    </form>
+    <aside>
+      <div class="card">
+        <h3 style="margin-top:0">사무국 연락처</h3>
+        <table class="tbl" style="margin-top:12px;font-size:15.5px">
+          <tr><th style="width:80px">전화</th><td><span data-site="tel"></span></td></tr>
+          <tr><th>이메일</th><td><span data-site="email"></span></td></tr>
+          <tr><th>주소</th><td><span data-site="address"></span></td></tr>
+        </table>
+        <p style="margin-top:14px;font-size:15px">업무시간: 평일 09:00–18:00</p>
+      </div>
+    </aside>
+  </div>
+</section>
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/data.js"></script>
+<script src="assets/main.js"></script>
+<style>@media(max-width:860px){#contact-grid{grid-template-columns:1fr!important}}</style>
+</body>
+</html>
