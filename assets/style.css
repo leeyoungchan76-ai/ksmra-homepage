@@ -409,3 +409,8 @@ html[lang="zh-CN"] body,html[lang="ja"] body,html[lang="zh-CN"] .intl,html[lang=
 @media (max-width:560px){.chips{grid-template-columns:1fr}.intl .hero h1{font-size:31px;overflow-wrap:anywhere}}
 html[lang="ja"] .intl .hero h1{word-break:keep-all;overflow-wrap:anywhere}
 .fold h3{color:var(--navy);font-size:18px;margin:22px 0 6px}.fold h3 small{font-weight:500;color:var(--muted)}
+
+/* 비교표 */
+.scroll-x{overflow-x:auto}
+.tbl.grid{min-width:640px}
+.tbl.grid tr:first-child th{white-space:nowrap}
