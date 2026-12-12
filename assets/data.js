@@ -35,10 +35,13 @@ var RESOURCES = [
 
 /* 정책·동향 연표: cat은 policy(국내 정책) / intl(국제 규범) / industry(산업·기술). date는 "연-월" */
 var TRENDS = [
+  { date: "2026-12", cat: "intl", title: "IMO 제112차 해사안전위원회(12. 14.~18.)에 원자력 상선 안전코드 개정 관련 제안과 IAEA 협력(ATLAS) 현황이 안건으로 올라 있습니다.", src: "Hellenic Shipping News", url: "https://www.hellenicshippingnews.com/what-to-expect-imo-maritime-safety-committee-msc-112-14-18-december-2026/" },
+  { date: "2026-09", cat: "policy", title: "「소형모듈원자로 개발 촉진 및 지원에 관한 특별법」과 시행령이 9월 11일부터 시행됐습니다.", src: "대한민국 정책브리핑", url: "https://www.korea.kr/news/policyNewsView.do?newsId=148971747" },
+  { date: "2026-05", cat: "intl", title: "미국 교통부·해사청이 상업용 원자력 추진선 SMR 이니셔티브를 발표했습니다.", src: "더구루", url: "https://www.theguru.co.kr/news/article.html?no=102938" },
   { date: "2026-08", cat: "policy", title: "정부가 2035년까지 SMR 선박 종합설계를 완료하고 건조에 착수한다는 목표를 밝혔습니다.", src: "뉴시스", url: "https://www.newsis.com/view/NISX20260826_0003762979" },
   { date: "2026-08", cat: "intl", title: "IAEA가 해양 원자력 국제협력체 ATLAS를 출범시켰고, 우리나라는 과학기술정보통신부 대표단이 참석했습니다.", src: "American Nuclear Society", url: "https://www.ans.org/news/2026-08-31/article-8353/" },
   { date: "2026-07", cat: "industry", title: "한국원자력연구원·선박해양플랜트연구소·삼성중공업의 용융염원자로 추진 컨테이너선 개념설계가 미국선급(ABS) 기본승인을 받았습니다.", src: "아시아경제", url: "https://view.asiae.co.kr/article/2026071608381234381" },
-  { date: "2026-06", cat: "industry", title: "HD현대가 SMR 추진선 개념설계 기본인증을 획득했습니다.", src: "헤럴드경제", url: "https://biz.heraldcorp.com/article/10764110" },
+  { date: "2026-06", cat: "industry", title: "HD현대가 영국선급(LR)에서 용융염원자로 추진 자동차운반선 개념설계 기본인증을 받았습니다.", src: "헤럴드경제", url: "https://biz.heraldcorp.com/article/10764110" },
   { date: "2026-02", cat: "policy", title: "「소형모듈원자로 개발 촉진 및 지원에 관한 특별법」이 국회를 통과했습니다.", src: "네이트 뉴스", url: "https://news.nate.com/view/20260212n32336" },
   { date: "2025-06", cat: "intl", title: "IMO 제110차 해사안전위원회가 원자력 상선 안전코드 개정 착수에 합의했습니다.", src: "SAFETY4SEA", url: "https://safety4sea.com/imo-agrees-to-revision-of-regulations-for-nuclear-powered-ships/" }
 ];
