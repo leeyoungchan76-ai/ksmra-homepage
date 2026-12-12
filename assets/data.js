@@ -6,8 +6,8 @@ var SITE = {
   nameKo: "한국해양SMR산업발전협회",
   nameEn: "Korea SMR Association for Maritime Industry (KSMRA)",
   chair: "이영찬",
-  address: "",        // 예: "부산광역시 영도구 ..."
-  tel: "",            // 예: "051-000-0000"
+  address: "부산광역시 영도구 태종로 727, 국립한국해양대학교 해사대학 신관 363호",
+  tel: "051-410-4661",
   fax: "",
   email: "",          // 예: "info@ksmra.org"  ← 문의 양식이 이 주소로 보냅니다
   regNo: "",          // 고유번호 또는 사업자등록번호
