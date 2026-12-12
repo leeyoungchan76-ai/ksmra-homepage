@@ -57,7 +57,7 @@
     f.className = "site-footer";
     f.innerHTML = '<div class="wrap"><div class="top"><div>' + brand() + "<dl>" +
       (EN ? '<dt>Email</dt><dd>' + esc(SITE.email) + '</dd><dt>Phone</dt><dd>+82-51-410-4661</dd>'
-          : row("이사장", "chair") + row("주소", "address") + row("전화", "tel") + row("팩스", "fax") + row("이메일", "email") + row("고유번호", "regNo")) +
+          : row("이사장(내정)", "chair") + row("주소", "address") + row("전화", "tel") + row("팩스", "fax") + row("이메일", "email") + row("고유번호", "regNo")) +
       "</dl></div>" + (EN ? "" : '<nav aria-label="하단 메뉴">' + MENU.concat(MORE).map(function (m) { return '<a href="' + m[0] + '">' + m[1] + "</a>"; }).join("") +
       '</nav>') +
       '</div><p class="copy">© ' + new Date().getFullYear() + " " + esc(EN ? SITE.nameEn : SITE.nameKo) + '. All rights reserved. · <a href="privacy.html">' + (EN ? "Privacy (Korean)" : "개인정보처리방침") + "</a></p></div>";
