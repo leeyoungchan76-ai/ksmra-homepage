@@ -193,3 +193,5 @@ table.tbl{width:100%;border-collapse:collapse;border-top:2px solid var(--navy);f
 .bio li::before{content:"";position:absolute;left:0;top:15px;width:5px;height:5px;background:var(--brass);border-radius:50%}
 @media (max-width:860px){.bio{grid-template-columns:1fr;gap:0}}
 @media (max-width:860px){.photo-img{max-width:220px}}
+.bio-wide{grid-column:1/-1}
+.bio-wide ul{margin-bottom:0}
