@@ -1,7 +1,7 @@
 /* 공통 머리말·꼬리말, 메뉴, 소식·자료 목록 그리기 */
 (function () {
   var MENU = [
-    ["about.html", "협회소개"], ["smr.html", "해양 SMR"], ["trends.html", "정책·동향"], ["industry.html", "기업 참여"],
+    ["about.html", "협회소개"], ["smr.html", "해양 SMR"], ["trends.html", "정책·동향"], ["imno.html", "IMNO"], ["industry.html", "기업 참여"],
     ["gov.html", "정부·공공"], ["members.html", "회원"], ["news.html", "소식"], ["contact.html", "문의"]
   ];
   var MORE = [["business.html", "주요사업"], ["resources.html", "자료실"], ["join.html", "회원가입"], ["articles.html", "정관"]];
