@@ -198,3 +198,4 @@ table.tbl{width:100%;border-collapse:collapse;border-top:2px solid var(--navy);f
 /* KSMRA 약자에서 SMR 강조 */
 .smr{color:var(--teal-d);font-weight:800}
 .hero .eyebrow .smr{color:#F2C46D}
+.site-footer .smr{color:#F2C46D}

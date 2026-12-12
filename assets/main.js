@@ -12,7 +12,7 @@
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function val(k) { return SITE[k] ? esc(SITE[k]) : '<span class="tbd">[확인 필요]</span>'; }
   function brand() {
-    return '<a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span><b>' + esc(SITE.nameKo) +
+    return '<a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span><b>' + esc(SITE.nameKo).replace("SMR", '<span class="smr">SMR</span>') +
       '</b><small>' + esc(SITE.nameEn).replace("KSMRA", 'K<span class="smr">SMR</span>A') + '</small></span></a>';
   }
 
