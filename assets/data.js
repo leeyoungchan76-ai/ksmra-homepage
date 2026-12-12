@@ -35,6 +35,9 @@ var RESOURCES = [
 
 /* 정책·동향 연표: cat은 policy(국내 정책) / intl(국제 규범) / industry(산업·기술). date는 "연-월" */
 var TRENDS = [
+  { date: "2026-08", cat: "intl", title: "미국 해사청(MARAD)과 CORE POWER가 미국 국적 원자력 추진 상선단의 상업·산업·규제 체계를 위한 협력각서를 체결했습니다. 조달 계약이나 예산 약정은 아니며, 업체는 2028년 이후 첫 건조를 목표로 합니다.", src: "Smart Maritime Network", url: "https://smartmaritimenetwork.com/2026/08/25/agreement-signed-for-us-flagged-nuclear-powered-merchant-ships/" },
+  { date: "2026-04", cat: "policy", title: "과학기술정보통신부 'SMR 선박 기업 간담회'에서 정부와 기업이 민관합동 SMR 선박 추진단을 조속히 구성하기로 합의했습니다.", src: "뉴시스", url: "https://www.newsis.com/view/NISX20260429_0003611007" },
+  { date: "2025-12", cat: "industry", title: "중국 장난(江南)조선소가 25,000TEU급 토륨 용융염원자로 컨테이너선을 설계 중이라고 밝혔습니다. 건조 착수는 약 10년 뒤로 예상했습니다.", src: "Interesting Engineering", url: "https://interestingengineering.com/transportation/china-plans-worlds-first-nuclear-cargo-ship" },
   { date: "2026-12", cat: "intl", title: "IMO 제112차 해사안전위원회(12. 14.~18.)에 원자력 상선 안전코드 개정 관련 제안과 IAEA 협력(ATLAS) 현황이 안건으로 올라 있습니다.", src: "Hellenic Shipping News", url: "https://www.hellenicshippingnews.com/what-to-expect-imo-maritime-safety-committee-msc-112-14-18-december-2026/" },
   { date: "2026-09", cat: "policy", title: "「소형모듈원자로 개발 촉진 및 지원에 관한 특별법」과 시행령이 9월 11일부터 시행됐습니다.", src: "대한민국 정책브리핑", url: "https://www.korea.kr/news/policyNewsView.do?newsId=148971747" },
   { date: "2026-05", cat: "intl", title: "미국 교통부·해사청이 상업용 원자력 추진선 SMR 이니셔티브를 발표했습니다.", src: "더구루", url: "https://www.theguru.co.kr/news/article.html?no=102938" },
