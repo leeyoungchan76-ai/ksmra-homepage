@@ -195,3 +195,6 @@ table.tbl{width:100%;border-collapse:collapse;border-top:2px solid var(--navy);f
 @media (max-width:860px){.photo-img{max-width:220px}}
 .bio-wide{grid-column:1/-1}
 .bio-wide ul{margin-bottom:0}
+/* KSMRA 약자에서 SMR 강조 */
+.smr{color:var(--teal-d);font-weight:800}
+.hero .eyebrow .smr{color:#F2C46D}
