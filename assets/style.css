@@ -199,3 +199,5 @@ table.tbl{width:100%;border-collapse:collapse;border-top:2px solid var(--navy);f
 .smr{color:var(--teal-d);font-weight:800}
 .hero .eyebrow .smr{color:#F2C46D}
 .site-footer .smr{color:#F2C46D}
+.ka{color:var(--navy);font-weight:800}
+.hero .eyebrow .ka,.site-footer .ka{color:#fff}
