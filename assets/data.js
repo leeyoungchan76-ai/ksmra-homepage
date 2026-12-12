@@ -42,6 +42,8 @@ var TRENDS = [
   { date: "2026-08", cat: "intl", title: "IAEA가 해양 원자력 국제협력체 ATLAS를 출범시켰고, 우리나라는 과학기술정보통신부 대표단이 참석했습니다.", src: "American Nuclear Society", url: "https://www.ans.org/news/2026-08-31/article-8353/" },
   { date: "2026-07", cat: "industry", title: "한국원자력연구원·선박해양플랜트연구소·삼성중공업의 용융염원자로 추진 컨테이너선 개념설계가 미국선급(ABS) 기본승인을 받았습니다.", src: "아시아경제", url: "https://view.asiae.co.kr/article/2026071608381234381" },
   { date: "2026-06", cat: "industry", title: "HD현대가 영국선급(LR)에서 용융염원자로 추진 자동차운반선 개념설계 기본인증을 받았습니다.", src: "헤럴드경제", url: "https://biz.heraldcorp.com/article/10764110" },
+  { date: "2026-05", cat: "intl", title: "IMO 제111차 해사안전위원회가 원자력 코드 개정 작업계획을 승인하고, 보안 위험을 범위에 넣을지 논의했습니다.", src: "협회 정리(MSC 111/22)", url: "imo.html#msc111" },
+  { date: "2026-01", cat: "intl", title: "IMO 선박설계·건조 전문위원회(SDC 12)가 원자력 코드 개정 작업계획 초안에 합의하고 통신작업반을 설치했습니다.", src: "IMO 회의 요약", url: "https://www.imo.org/en/mediacentre/meetingsummaries/pages/sdc-12.aspx" },
   { date: "2026-02", cat: "policy", title: "「소형모듈원자로 개발 촉진 및 지원에 관한 특별법」이 국회를 통과했습니다.", src: "네이트 뉴스", url: "https://news.nate.com/view/20260212n32336" },
   { date: "2025-06", cat: "intl", title: "IMO 제110차 해사안전위원회가 원자력 상선 안전코드 개정 착수에 합의했습니다.", src: "SAFETY4SEA", url: "https://safety4sea.com/imo-agrees-to-revision-of-regulations-for-nuclear-powered-ships/" }
 ];

@@ -9,6 +9,7 @@
   var here = location.pathname.split("/").pop() || "index.html";
   if (here === "articles.html" || here === "business.html") here = "about.html";
   if (here === "resources.html") here = "news.html";
+  if (here === "imo.html") here = "trends.html";
   if (here === "join.html") here = "members.html";
   var EN = document.documentElement.lang === "en";
   document.documentElement.classList.add("js");
