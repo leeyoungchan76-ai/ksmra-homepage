@@ -175,3 +175,21 @@ table.tbl{width:100%;border-collapse:collapse;border-top:2px solid var(--navy);f
   .brand b{font-size:15.5px}.brand img{width:38px;height:38px}.brand{gap:8px;min-width:0}
   .menu-btn{flex:none}
 }
+/* 정관 */
+.wrap.narrow{max-width:860px}
+.law{padding-top:48px}
+.law h2{font-size:22px;color:var(--navy);margin:44px 0 14px;padding-bottom:8px;border-bottom:2px solid var(--navy);scroll-margin-top:140px}
+.law p{margin:0 0 10px;line-height:1.85}
+.law b{color:var(--navy)}
+.law .items{margin:0 0 14px 1.6em;line-height:1.8}
+.law-status{background:#FFF7E0;border:1px solid #E9D49A;border-radius:8px;padding:12px 16px}
+.law-table{margin:6px 0 16px;max-width:520px}
+.officers td,.officers th{vertical-align:top}
+.photo-img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:var(--radius);display:block}
+.bio{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.bio h3{font-size:18px;color:var(--navy);margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--teal)}
+.bio ul{list-style:none;margin:0 0 28px;padding:0}
+.bio li{padding:6px 0 6px 14px;position:relative;line-height:1.6;border-bottom:1px dashed var(--line)}
+.bio li::before{content:"";position:absolute;left:0;top:15px;width:5px;height:5px;background:var(--brass);border-radius:50%}
+@media (max-width:860px){.bio{grid-template-columns:1fr;gap:0}}
+@media (max-width:860px){.photo-img{max-width:220px}}

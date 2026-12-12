@@ -5,6 +5,7 @@
     ["news.html", "협회소식"], ["resources.html", "자료실"], ["contact.html", "문의"]
   ];
   var here = location.pathname.split("/").pop() || "index.html";
+  if (here === "articles.html") here = "about.html";
   var TAG = { notice: ["공지", ""], event: ["행사", "event"], press: ["보도", "press"] };
   var CAT = { policy: "정책", tech: "기술", intl: "국제동향" };
 
