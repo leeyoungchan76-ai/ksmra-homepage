@@ -1,12 +1,14 @@
 /* 공통 머리말·꼬리말, 메뉴, 소식·자료 목록 그리기 */
 (function () {
   var MENU = [
-    ["about.html", "협회소개"], ["smr.html", "해양 SMR"], ["business.html", "주요사업"], ["members.html", "회원"],
-    ["news.html", "협회소식"], ["resources.html", "자료실"], ["contact.html", "문의"]
+    ["about.html", "협회소개"], ["smr.html", "해양 SMR"], ["trends.html", "정책·동향"], ["industry.html", "기업 참여"],
+    ["gov.html", "정부·공공"], ["members.html", "회원"], ["news.html", "소식"], ["contact.html", "문의"]
   ];
+  var MORE = [["business.html", "주요사업"], ["resources.html", "자료실"], ["join.html", "회원가입"], ["articles.html", "정관"]];
   var btn_label;
   var here = location.pathname.split("/").pop() || "index.html";
-  if (here === "articles.html") here = "about.html";
+  if (here === "articles.html" || here === "business.html") here = "about.html";
+  if (here === "resources.html") here = "news.html";
   if (here === "join.html") here = "members.html";
   var EN = document.documentElement.lang === "en";
   document.documentElement.classList.add("js");
@@ -56,8 +58,8 @@
     f.innerHTML = '<div class="wrap"><div class="top"><div>' + brand() + "<dl>" +
       (EN ? '<dt>Email</dt><dd>' + esc(SITE.email) + '</dd><dt>Phone</dt><dd>+82-51-410-4661</dd>'
           : row("이사장", "chair") + row("주소", "address") + row("전화", "tel") + row("팩스", "fax") + row("이메일", "email") + row("고유번호", "regNo")) +
-      "</dl></div>" + (EN ? "" : '<nav aria-label="하단 메뉴">' + MENU.map(function (m) { return '<a href="' + m[0] + '">' + m[1] + "</a>"; }).join("") +
-      '<a href="join.html">회원가입</a><a href="articles.html">정관</a></nav>') +
+      "</dl></div>" + (EN ? "" : '<nav aria-label="하단 메뉴">' + MENU.concat(MORE).map(function (m) { return '<a href="' + m[0] + '">' + m[1] + "</a>"; }).join("") +
+      '</nav>') +
       '</div><p class="copy">© ' + new Date().getFullYear() + " " + esc(EN ? SITE.nameEn : SITE.nameKo) + '. All rights reserved. · <a href="privacy.html">' + (EN ? "Privacy (Korean)" : "개인정보처리방침") + "</a></p></div>";
   }
 
@@ -180,4 +182,62 @@
     });
   }
   if (matchMedia("(prefers-reduced-motion: reduce)").matches) document.querySelectorAll(".hero svg").forEach(function (s) { if (s.pauseAnimations) s.pauseAnimations(); });
+
+  /* 일반 신청 양식 (참여 의향서·협력 요청) */
+  document.querySelectorAll("form[data-subject]").forEach(function (f) {
+    f.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var d = new FormData(f), lines = [];
+      d.forEach(function (v, k) { lines.push(k + ": " + v); });
+      var msg = f.querySelector(".msg"); msg.id = msg.id || "m-" + Math.random().toString(36).slice(2);
+      mail(f.getAttribute("data-subject") + " " + d.get(f.getAttribute("data-key")), lines.join("\n") + "\n\n개인정보 수집·이용에 동의합니다.", msg.id);
+    });
+  });
+
+  /* 공급망 지도 */
+  var cb = document.querySelectorAll(".chain-btn");
+  cb.forEach(function (b) {
+    b.addEventListener("click", function () {
+      cb.forEach(function (x) { x.setAttribute("aria-pressed", x === b); });
+      document.querySelectorAll(".chain-panel > div").forEach(function (p) { p.hidden = p.getAttribute("data-p") !== b.getAttribute("data-c"); });
+      var panel = document.querySelector(".chain-panel");
+      if (innerWidth <= 860) panel.scrollIntoView({ block: "nearest" });
+    });
+  });
+  document.querySelectorAll("[data-pick]").forEach(function (a) {
+    a.addEventListener("click", function () { var s = document.getElementById("i-area"); if (s) s.value = a.getAttribute("data-pick"); });
+  });
+
+  /* 준비도 자가진단 */
+  var cf = document.getElementById("check-form");
+  if (cf) cf.addEventListener("change", function () {
+    var n = cf.querySelectorAll("fieldset").length, done = cf.querySelectorAll("input:checked"), out = document.getElementById("check-result");
+    if (done.length < n) { out.innerHTML = "<p>" + done.length + " / " + n + " 문항 응답</p>"; return; }
+    var sum = 0; done.forEach(function (i) { sum += +i.value; });
+    var r = sum >= 8 ? ["참여 단계", "가진 실적이 많습니다. 적용할 분야를 정하고 공동연구·실증 참여를 검토해 보십시오."]
+          : sum >= 4 ? ["준비 단계", "기반이 있습니다. 부족한 품질보증·인증 항목을 확인하고 협력 상대를 찾아보십시오."]
+          : ["이해 단계", "먼저 공급망 지도에서 관련 분야를 고르고, 적용 규정과 시장 일정을 학습하는 것부터 권합니다."];
+    out.innerHTML = '<div class="meter"><i style="width:' + Math.round(sum / (2 * n) * 100) + '%"></i></div><h3>' + r[0] + "</h3><p>" + r[1] + '</p><a class="btn btn-navy sm" href="#apply">참여 의향서 작성</a>';
+  });
+
+  /* 정책·동향 연표 */
+  var tl = document.getElementById("trend-list");
+  if (tl && typeof TRENDS !== "undefined") {
+    var NAME = { policy: "국내 정책", intl: "국제 규범", industry: "산업·기술" };
+    var show = function (c) {
+      tl.innerHTML = TRENDS.filter(function (t) { return c === "all" || t.cat === c; })
+        .sort(function (a, b) { return b.date.localeCompare(a.date); })
+        .map(function (t) {
+          return "<li><b>" + t.date.replace("-", ". ") + '. <span class="tag press">' + NAME[t.cat] + "</span></b>" + esc(t.title) +
+            ' <a class="ln" href="' + esc(t.url) + '" target="_blank" rel="noopener">출처: ' + esc(t.src) + " ↗</a></li>";
+        }).join("");
+    };
+    document.querySelectorAll("[data-t]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        document.querySelectorAll("[data-t]").forEach(function (x) { x.setAttribute("aria-pressed", x === b); });
+        show(b.getAttribute("data-t"));
+      });
+    });
+    show("all");
+  }
 })();
