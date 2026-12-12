@@ -32,7 +32,7 @@
     h.innerHTML = '<a class="skip" href="#main">본문 바로가기</a><div class="wrap">' + brand() +
       '<button class="menu-btn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="gnb">☰</button>' +
       '<nav class="gnb" id="gnb" aria-label="주 메뉴"><ul>' + items +
-      '<li><a class="lang" href="en.html" lang="en">EN</a></li><li><a class="cta" href="join.html">회원가입</a></li></ul></nav></div><i class="progress" aria-hidden="true"></i>';
+      '<li><details class="lang-menu"><summary aria-label="언어 선택 Language"><span aria-hidden="true">🌐</span> KO</summary><ul><li><a href="./" aria-current="true">한국어</a></li><li><a href="en/" lang="en">English</a></li><li><a href="zh/" lang="zh">中文</a></li><li><a href="ja/" lang="ja">日本語</a></li><li><a href="vi/" lang="vi">Tiếng Việt</a></li><li><a href="ar/" lang="ar">العربية</a></li><li><a href="fr/" lang="fr">Français</a></li><li><a href="es/" lang="es">Español</a></li></ul></details></li><li><a class="cta" href="join.html">회원가입</a></li></ul></nav></div><i class="progress" aria-hidden="true"></i>';
     if (EN) {
       h.querySelector(".gnb ul").innerHTML = '<li><a href="#about">Purpose</a></li><li><a href="#work">Our work</a></li><li><a href="#contact">Contact</a></li><li><a class="lang" href="index.html" lang="ko">한국어</a></li>';
       h.querySelector(".skip").textContent = "Skip to content";
@@ -42,6 +42,8 @@
     if (EN) btn.setAttribute("aria-label", btn_label);
     function close() { nav.classList.remove("open"); btn.setAttribute("aria-expanded", "false"); btn.textContent = "☰"; }
     nav.addEventListener("click", function (e) { if (e.target.closest("a")) close(); });
+    var lm = h.querySelector(".lang-menu");
+    if (lm) document.addEventListener("click", function (e) { if (!lm.contains(e.target)) lm.open = false; });
     document.addEventListener("keydown", function (e) { if (e.key === "Escape" && nav.classList.contains("open")) { close(); btn.focus(); } });
     btn.addEventListener("click", function () {
       var open = nav.classList.toggle("open");
