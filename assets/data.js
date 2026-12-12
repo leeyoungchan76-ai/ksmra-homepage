@@ -24,9 +24,11 @@ var NEWS = [
     body: "창립총회 일시와 장소는 확정되는 대로 이 게시판에 공지합니다." }
 ];
 
-/* 자료실: cat은 policy(정책) / tech(기술) / intl(국제동향), file은 site/files/ 안의 파일명 */
+/* 자료실: cat은 assoc(협회 문서) / tech(기술) / intl(국제동향), url은 페이지 주소 또는 파일 경로(files/…) */
 var RESOURCES = [
-  { cat: "policy", date: "2026-12-12", title: "협회 설립 취지문", file: "" },
-  { cat: "intl",   date: "2026-12-12", title: "해양 원자력 관련 국제기구 논의 동향 개요", file: "" },
-  { cat: "tech",   date: "2026-12-12", title: "선박용 SMR 안전·인증 기술 쟁점 정리", file: "" }
+  { cat: "assoc", title: "정관(초안) 전문", url: "articles.html" },
+  { cat: "assoc", title: "회원가입 신청서 (작성·인쇄)", url: "join.html" },
+  { cat: "tech",  title: "해양 SMR 바로 알기 — 개념과 추진선 구조", url: "smr.html" },
+  { cat: "intl",  title: "IMO, 원자력 상선 안전코드 개정 착수 합의 (SAFETY4SEA, 영문)", url: "https://safety4sea.com/imo-agrees-to-revision-of-regulations-for-nuclear-powered-ships/" },
+  { cat: "intl",  title: "IAEA ATLAS 이니셔티브 출범 (American Nuclear Society, 영문)", url: "https://www.ans.org/news/2026-08-31/article-8353/" }
 ];
